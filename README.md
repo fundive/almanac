@@ -28,9 +28,12 @@ project, `ocean-data`.
 
 ## Hosting
 
-The central database is run by the FunDive project. Its hosting costs are
-currently covered by [Fun Divers Taiwan](https://www.fundiverstw.com), the
-Taipei dive shop that field-tests FunDive.
+The central database will be run by the FunDive project, and
+[Fun Divers Taiwan](https://www.fundiverstw.com), the Taipei dive shop that
+field-tests FunDive, has agreed to cover its hosting costs. It does not exist
+yet. The hosting account is to be held by the project, with the shop as the
+paying party: paying for hosting does not make the shop the owner of the
+project or its data.
 
 ## License
 
