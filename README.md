@@ -1,0 +1,45 @@
+# FunDive Almanac
+
+**Crowdsourced dive-site conditions and wildlife sightings, shared by every FunDive deployment.**
+
+Divers record what the weather, the water and the wildlife were like at a dive site on a given day: air and water temperature, visibility, current, waves, weather, and sightings keyed on scientific names. Pooled across every shop that turns it on, the record shows seasonal trends at each site and for particular species that no single shop's memory can.
+
+Almanac is one of the crowdsourced ocean-data projects of
+[FunDive](https://github.com/fundive/fundive), the free, open-source,
+self-hostable platform for running a dive center. Each shop hosts its own
+FunDive, with its own bookings and customer data. The ocean-data projects are
+different: each has one central database that every FunDive deployment reads
+from and contributes to, so observations from every participating shop add up
+to one shared record.
+
+## Status
+
+**Planning.** Almanac works today, but inside FunDive: as the `almanac_records` and `almanac_sightings` tables, and the `/almanac` page, in each
+shop's own database. This repository is where it moves to. It will hold:
+
+- the schema and migrations for the central database;
+- the API that FunDive deployments submit to and read from;
+- moderation, so every record is reviewed before it is published;
+- open-data exports of the approved, de-identified record.
+
+A shop switches it on or off in its `fundive.config.ts`. The dive-site and
+species catalogs that the ocean-data projects share live in a separate small
+project, `ocean-data`.
+
+## Hosting
+
+The central database is run by the FunDive project. Its hosting costs are
+currently covered by [Fun Divers Taiwan](https://www.fundiverstw.com), the
+Taipei dive shop that field-tests FunDive.
+
+## License
+
+Copyright (C) 2026 Eric Odle and FunDive contributors
+
+The code is free software under the **GNU Affero General Public License,
+version 3 or later** (`AGPL-3.0-or-later`); see [LICENSE](LICENSE). The license
+for the published data is still to be decided.
+
+Contributions are welcome. Commits are signed off under the
+[Developer Certificate of Origin](https://developercertificate.org/)
+(`git commit -s`), as in the main FunDive repository.
