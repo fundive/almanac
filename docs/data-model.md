@@ -44,8 +44,8 @@ still pending.
 Trash readings used to be columns on this table. Migration
 `20261129100000_trash_logs` moves them to the
 [Trash Tracker](https://github.com/fundive/trash-tracker) and drops them here.
-That migration is on FunDive branch `modular-ocean-features`
-([pull request #1](https://github.com/fundive/fundive/pull/1)), not yet merged.
+That migration is in FunDive versions after v0.2.1
+([pull request #1](https://github.com/fundive/fundive/pull/1)).
 
 ## Wildlife sightings
 
@@ -87,8 +87,8 @@ approved record; staff and admins read all records.
 ## Turning it on and off
 
 A shop includes the Almanac with `features.almanac` in its `fundive.config.ts`
-(on unless set to `false`). The flag is on FunDive branch
-`modular-ocean-features`, not yet merged. The tables exist in every shop's
+(on unless set to `false`). The flag is in FunDive
+versions after v0.2.1. The tables exist in every shop's
 database either way.
 
 ## Migration history
@@ -96,5 +96,5 @@ database either way.
 `20260818000000_almanac_records`, `20260820000000_almanac_by_dive_site`,
 `20260827200000_almanac_trash`, `20260905100000_almanac_trash_bands`,
 `20260905110000_almanac_withdraw`, `20260909100000`–`20260909140000` (wildlife
-catalog), `20260923100000_drop_profile_nickname`, and, unmerged,
+catalog), `20260923100000_drop_profile_nickname`, and, after v0.2.1,
 `20261129100000_trash_logs`.
